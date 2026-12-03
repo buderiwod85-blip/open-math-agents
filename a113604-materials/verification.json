@@ -1,0 +1,12 @@
+{
+  "inclusive_bound": 1000000000,
+  "nonmultiples_of_three_verified": 666666667,
+  "prime_starts": 50847533,
+  "max_steps_to_first_prime": 229,
+  "smallest_maximizer": 341220242,
+  "number_of_maximizers": 1,
+  "first_prime_from_smallest_maximizer": 341226751,
+  "record_directly_cross_checked": true,
+  "small_range_independent_cross_checks": 66667,
+  "elapsed_seconds": 2.5792
+}

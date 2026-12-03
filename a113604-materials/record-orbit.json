@@ -1,0 +1,921 @@
+{
+  "first_prime": 341226751,
+  "composite_prefix": [
+    {
+      "n": 341220242,
+      "least_factor": 2
+    },
+    {
+      "n": 341220262,
+      "least_factor": 2
+    },
+    {
+      "n": 341220284,
+      "least_factor": 2
+    },
+    {
+      "n": 341220310,
+      "least_factor": 2
+    },
+    {
+      "n": 341220326,
+      "least_factor": 2
+    },
+    {
+      "n": 341220349,
+      "least_factor": 6079
+    },
+    {
+      "n": 341220377,
+      "least_factor": 787
+    },
+    {
+      "n": 341220406,
+      "least_factor": 2
+    },
+    {
+      "n": 341220428,
+      "least_factor": 2
+    },
+    {
+      "n": 341220454,
+      "least_factor": 2
+    },
+    {
+      "n": 341220479,
+      "least_factor": 23
+    },
+    {
+      "n": 341220511,
+      "least_factor": 277
+    },
+    {
+      "n": 341220530,
+      "least_factor": 2
+    },
+    {
+      "n": 341220550,
+      "least_factor": 2
+    },
+    {
+      "n": 341220572,
+      "least_factor": 2
+    },
+    {
+      "n": 341220598,
+      "least_factor": 2
+    },
+    {
+      "n": 341220632,
+      "least_factor": 2
+    },
+    {
+      "n": 341220655,
+      "least_factor": 5
+    },
+    {
+      "n": 341220683,
+      "least_factor": 97
+    },
+    {
+      "n": 341220712,
+      "least_factor": 2
+    },
+    {
+      "n": 341220734,
+      "least_factor": 2
+    },
+    {
+      "n": 341220760,
+      "least_factor": 2
+    },
+    {
+      "n": 341220785,
+      "least_factor": 5
+    },
+    {
+      "n": 341220817,
+      "least_factor": 7
+    },
+    {
+      "n": 341220845,
+      "least_factor": 5
+    },
+    {
+      "n": 341220874,
+      "least_factor": 2
+    },
+    {
+      "n": 341220905,
+      "least_factor": 5
+    },
+    {
+      "n": 341220931,
+      "least_factor": 29
+    },
+    {
+      "n": 341220956,
+      "least_factor": 2
+    },
+    {
+      "n": 341220988,
+      "least_factor": 2
+    },
+    {
+      "n": 341221025,
+      "least_factor": 5
+    },
+    {
+      "n": 341221045,
+      "least_factor": 5
+    },
+    {
+      "n": 341221067,
+      "least_factor": 11
+    },
+    {
+      "n": 341221093,
+      "least_factor": 17
+    },
+    {
+      "n": 341221118,
+      "least_factor": 2
+    },
+    {
+      "n": 341221141,
+      "least_factor": 37
+    },
+    {
+      "n": 341221160,
+      "least_factor": 2
+    },
+    {
+      "n": 341221180,
+      "least_factor": 2
+    },
+    {
+      "n": 341221202,
+      "least_factor": 2
+    },
+    {
+      "n": 341221219,
+      "least_factor": 16007
+    },
+    {
+      "n": 341221244,
+      "least_factor": 2
+    },
+    {
+      "n": 341221267,
+      "least_factor": 1873
+    },
+    {
+      "n": 341221295,
+      "least_factor": 5
+    },
+    {
+      "n": 341221324,
+      "least_factor": 2
+    },
+    {
+      "n": 341221346,
+      "least_factor": 2
+    },
+    {
+      "n": 341221372,
+      "least_factor": 2
+    },
+    {
+      "n": 341221397,
+      "least_factor": 11
+    },
+    {
+      "n": 341221429,
+      "least_factor": 163
+    },
+    {
+      "n": 341221457,
+      "least_factor": 47
+    },
+    {
+      "n": 341221486,
+      "least_factor": 2
+    },
+    {
+      "n": 341221517,
+      "least_factor": 7
+    },
+    {
+      "n": 341221543,
+      "least_factor": 13
+    },
+    {
+      "n": 341221568,
+      "least_factor": 2
+    },
+    {
+      "n": 341221600,
+      "least_factor": 2
+    },
+    {
+      "n": 341221619,
+      "least_factor": 31
+    },
+    {
+      "n": 341221648,
+      "least_factor": 2
+    },
+    {
+      "n": 341221679,
+      "least_factor": 229
+    },
+    {
+      "n": 341221714,
+      "least_factor": 2
+    },
+    {
+      "n": 341221739,
+      "least_factor": 17
+    },
+    {
+      "n": 341221771,
+      "least_factor": 11
+    },
+    {
+      "n": 341221799,
+      "least_factor": 103
+    },
+    {
+      "n": 341221837,
+      "least_factor": 11
+    },
+    {
+      "n": 341221868,
+      "least_factor": 2
+    },
+    {
+      "n": 341221903,
+      "least_factor": 11
+    },
+    {
+      "n": 341221928,
+      "least_factor": 2
+    },
+    {
+      "n": 341221960,
+      "least_factor": 2
+    },
+    {
+      "n": 341221988,
+      "least_factor": 2
+    },
+    {
+      "n": 341222026,
+      "least_factor": 2
+    },
+    {
+      "n": 341222048,
+      "least_factor": 2
+    },
+    {
+      "n": 341222074,
+      "least_factor": 2
+    },
+    {
+      "n": 341222099,
+      "least_factor": 151
+    },
+    {
+      "n": 341222131,
+      "least_factor": 41
+    },
+    {
+      "n": 341222150,
+      "least_factor": 2
+    },
+    {
+      "n": 341222170,
+      "least_factor": 2
+    },
+    {
+      "n": 341222192,
+      "least_factor": 2
+    },
+    {
+      "n": 341222218,
+      "least_factor": 2
+    },
+    {
+      "n": 341222243,
+      "least_factor": 43
+    },
+    {
+      "n": 341222266,
+      "least_factor": 2
+    },
+    {
+      "n": 341222294,
+      "least_factor": 2
+    },
+    {
+      "n": 341222323,
+      "least_factor": 13
+    },
+    {
+      "n": 341222345,
+      "least_factor": 5
+    },
+    {
+      "n": 341222371,
+      "least_factor": 7
+    },
+    {
+      "n": 341222396,
+      "least_factor": 2
+    },
+    {
+      "n": 341222428,
+      "least_factor": 2
+    },
+    {
+      "n": 341222456,
+      "least_factor": 2
+    },
+    {
+      "n": 341222485,
+      "least_factor": 5
+    },
+    {
+      "n": 341222516,
+      "least_factor": 2
+    },
+    {
+      "n": 341222542,
+      "least_factor": 2
+    },
+    {
+      "n": 341222567,
+      "least_factor": 7
+    },
+    {
+      "n": 341222599,
+      "least_factor": 10331
+    },
+    {
+      "n": 341222636,
+      "least_factor": 2
+    },
+    {
+      "n": 341222665,
+      "least_factor": 5
+    },
+    {
+      "n": 341222696,
+      "least_factor": 2
+    },
+    {
+      "n": 341222731,
+      "least_factor": 1601
+    },
+    {
+      "n": 341222756,
+      "least_factor": 2
+    },
+    {
+      "n": 341222788,
+      "least_factor": 2
+    },
+    {
+      "n": 341222825,
+      "least_factor": 5
+    },
+    {
+      "n": 341222854,
+      "least_factor": 2
+    },
+    {
+      "n": 341222885,
+      "least_factor": 5
+    },
+    {
+      "n": 341222920,
+      "least_factor": 2
+    },
+    {
+      "n": 341222945,
+      "least_factor": 5
+    },
+    {
+      "n": 341222977,
+      "least_factor": 1103
+    },
+    {
+      "n": 341223014,
+      "least_factor": 2
+    },
+    {
+      "n": 341223034,
+      "least_factor": 2
+    },
+    {
+      "n": 341223056,
+      "least_factor": 2
+    },
+    {
+      "n": 341223082,
+      "least_factor": 2
+    },
+    {
+      "n": 341223107,
+      "least_factor": 31
+    },
+    {
+      "n": 341223130,
+      "least_factor": 2
+    },
+    {
+      "n": 341223149,
+      "least_factor": 47
+    },
+    {
+      "n": 341223178,
+      "least_factor": 2
+    },
+    {
+      "n": 341223209,
+      "least_factor": 83
+    },
+    {
+      "n": 341223235,
+      "least_factor": 5
+    },
+    {
+      "n": 341223260,
+      "least_factor": 2
+    },
+    {
+      "n": 341223283,
+      "least_factor": 2609
+    },
+    {
+      "n": 341223311,
+      "least_factor": 11
+    },
+    {
+      "n": 341223331,
+      "least_factor": 23
+    },
+    {
+      "n": 341223353,
+      "least_factor": 3343
+    },
+    {
+      "n": 341223379,
+      "least_factor": 7
+    },
+    {
+      "n": 341223413,
+      "least_factor": 19
+    },
+    {
+      "n": 341223436,
+      "least_factor": 2
+    },
+    {
+      "n": 341223464,
+      "least_factor": 2
+    },
+    {
+      "n": 341223493,
+      "least_factor": 13
+    },
+    {
+      "n": 341223524,
+      "least_factor": 2
+    },
+    {
+      "n": 341223550,
+      "least_factor": 2
+    },
+    {
+      "n": 341223575,
+      "least_factor": 5
+    },
+    {
+      "n": 341223607,
+      "least_factor": 23
+    },
+    {
+      "n": 341223635,
+      "least_factor": 5
+    },
+    {
+      "n": 341223664,
+      "least_factor": 2
+    },
+    {
+      "n": 341223695,
+      "least_factor": 5
+    },
+    {
+      "n": 341223730,
+      "least_factor": 2
+    },
+    {
+      "n": 341223755,
+      "least_factor": 5
+    },
+    {
+      "n": 341223787,
+      "least_factor": 97
+    },
+    {
+      "n": 341223824,
+      "least_factor": 2
+    },
+    {
+      "n": 341223853,
+      "least_factor": 41
+    },
+    {
+      "n": 341223884,
+      "least_factor": 2
+    },
+    {
+      "n": 341223919,
+      "least_factor": 167
+    },
+    {
+      "n": 341223953,
+      "least_factor": 7
+    },
+    {
+      "n": 341223985,
+      "least_factor": 5
+    },
+    {
+      "n": 341224022,
+      "least_factor": 2
+    },
+    {
+      "n": 341224042,
+      "least_factor": 2
+    },
+    {
+      "n": 341224064,
+      "least_factor": 2
+    },
+    {
+      "n": 341224090,
+      "least_factor": 2
+    },
+    {
+      "n": 341224115,
+      "least_factor": 5
+    },
+    {
+      "n": 341224138,
+      "least_factor": 2
+    },
+    {
+      "n": 341224166,
+      "least_factor": 2
+    },
+    {
+      "n": 341224195,
+      "least_factor": 5
+    },
+    {
+      "n": 341224226,
+      "least_factor": 2
+    },
+    {
+      "n": 341224252,
+      "least_factor": 2
+    },
+    {
+      "n": 341224277,
+      "least_factor": 47
+    },
+    {
+      "n": 341224309,
+      "least_factor": 89
+    },
+    {
+      "n": 341224337,
+      "least_factor": 11923
+    },
+    {
+      "n": 341224366,
+      "least_factor": 2
+    },
+    {
+      "n": 341224397,
+      "least_factor": 37
+    },
+    {
+      "n": 341224432,
+      "least_factor": 2
+    },
+    {
+      "n": 341224457,
+      "least_factor": 7
+    },
+    {
+      "n": 341224489,
+      "least_factor": 127
+    },
+    {
+      "n": 341224526,
+      "least_factor": 2
+    },
+    {
+      "n": 341224555,
+      "least_factor": 5
+    },
+    {
+      "n": 341224586,
+      "least_factor": 2
+    },
+    {
+      "n": 341224621,
+      "least_factor": 79
+    },
+    {
+      "n": 341224646,
+      "least_factor": 2
+    },
+    {
+      "n": 341224678,
+      "least_factor": 2
+    },
+    {
+      "n": 341224715,
+      "least_factor": 5
+    },
+    {
+      "n": 341224744,
+      "least_factor": 2
+    },
+    {
+      "n": 341224775,
+      "least_factor": 5
+    },
+    {
+      "n": 341224810,
+      "least_factor": 2
+    },
+    {
+      "n": 341224835,
+      "least_factor": 5
+    },
+    {
+      "n": 341224867,
+      "least_factor": 17
+    },
+    {
+      "n": 341224904,
+      "least_factor": 2
+    },
+    {
+      "n": 341224933,
+      "least_factor": 7
+    },
+    {
+      "n": 341224964,
+      "least_factor": 2
+    },
+    {
+      "n": 341224999,
+      "least_factor": 3797
+    },
+    {
+      "n": 341225042,
+      "least_factor": 2
+    },
+    {
+      "n": 341225065,
+      "least_factor": 5
+    },
+    {
+      "n": 341225093,
+      "least_factor": 11
+    },
+    {
+      "n": 341225122,
+      "least_factor": 2
+    },
+    {
+      "n": 341225144,
+      "least_factor": 2
+    },
+    {
+      "n": 341225170,
+      "least_factor": 2
+    },
+    {
+      "n": 341225195,
+      "least_factor": 5
+    },
+    {
+      "n": 341225227,
+      "least_factor": 7
+    },
+    {
+      "n": 341225255,
+      "least_factor": 5
+    },
+    {
+      "n": 341225284,
+      "least_factor": 2
+    },
+    {
+      "n": 341225315,
+      "least_factor": 5
+    },
+    {
+      "n": 341225341,
+      "least_factor": 163
+    },
+    {
+      "n": 341225366,
+      "least_factor": 2
+    },
+    {
+      "n": 341225398,
+      "least_factor": 2
+    },
+    {
+      "n": 341225435,
+      "least_factor": 5
+    },
+    {
+      "n": 341225464,
+      "least_factor": 2
+    },
+    {
+      "n": 341225495,
+      "least_factor": 5
+    },
+    {
+      "n": 341225530,
+      "least_factor": 2
+    },
+    {
+      "n": 341225555,
+      "least_factor": 5
+    },
+    {
+      "n": 341225587,
+      "least_factor": 31
+    },
+    {
+      "n": 341225624,
+      "least_factor": 2
+    },
+    {
+      "n": 341225653,
+      "least_factor": 14563
+    },
+    {
+      "n": 341225684,
+      "least_factor": 2
+    },
+    {
+      "n": 341225719,
+      "least_factor": 173
+    },
+    {
+      "n": 341225753,
+      "least_factor": 11
+    },
+    {
+      "n": 341225785,
+      "least_factor": 5
+    },
+    {
+      "n": 341225822,
+      "least_factor": 2
+    },
+    {
+      "n": 341225851,
+      "least_factor": 59
+    },
+    {
+      "n": 341225882,
+      "least_factor": 2
+    },
+    {
+      "n": 341225917,
+      "least_factor": 109
+    },
+    {
+      "n": 341225951,
+      "least_factor": 11
+    },
+    {
+      "n": 341225983,
+      "least_factor": 7
+    },
+    {
+      "n": 341226020,
+      "least_factor": 2
+    },
+    {
+      "n": 341226040,
+      "least_factor": 2
+    },
+    {
+      "n": 341226062,
+      "least_factor": 2
+    },
+    {
+      "n": 341226088,
+      "least_factor": 2
+    },
+    {
+      "n": 341226122,
+      "least_factor": 2
+    },
+    {
+      "n": 341226145,
+      "least_factor": 5
+    },
+    {
+      "n": 341226173,
+      "least_factor": 37
+    },
+    {
+      "n": 341226202,
+      "least_factor": 2
+    },
+    {
+      "n": 341226224,
+      "least_factor": 2
+    },
+    {
+      "n": 341226250,
+      "least_factor": 2
+    },
+    {
+      "n": 341226275,
+      "least_factor": 5
+    },
+    {
+      "n": 341226307,
+      "least_factor": 7043
+    },
+    {
+      "n": 341226335,
+      "least_factor": 5
+    },
+    {
+      "n": 341226364,
+      "least_factor": 2
+    },
+    {
+      "n": 341226395,
+      "least_factor": 5
+    },
+    {
+      "n": 341226430,
+      "least_factor": 2
+    },
+    {
+      "n": 341226455,
+      "least_factor": 5
+    },
+    {
+      "n": 341226487,
+      "least_factor": 7
+    },
+    {
+      "n": 341226524,
+      "least_factor": 2
+    },
+    {
+      "n": 341226553,
+      "least_factor": 541
+    },
+    {
+      "n": 341226584,
+      "least_factor": 2
+    },
+    {
+      "n": 341226619,
+      "least_factor": 61
+    },
+    {
+      "n": 341226653,
+      "least_factor": 313
+    },
+    {
+      "n": 341226685,
+      "least_factor": 5
+    },
+    {
+      "n": 341226722,
+      "least_factor": 2
+    }
+  ]
+}
